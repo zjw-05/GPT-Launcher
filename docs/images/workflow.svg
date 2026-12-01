@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
+  <title id="title">GPT-Launcher 项目入口生成流程</title>
+  <desc id="desc">在电脑上为项目填写桌面名称、粘贴 ChatGPT 项目链接并选择图标。生成 APK 并安装到 Android 设备后，点击桌面图标即可进入对应项目。</desc>
+  <defs>
+    <g id="book" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 4q5-2 10 1.5Q17 2 22 4v15q-5-2-10 1.5Q7 17 2 19z"/>
+      <path d="M12 5.5v15"/>
+    </g>
+    <g id="arrow" fill="none" stroke="#7e94a4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path d="M0 0h54m-9-8 9 8-9 8"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="958" height="378" rx="22" fill="#fff" stroke="#d6e3e1"/>
+  <g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#18332e">
+    <!-- Desktop generator with matching project name and icon. -->
+    <rect x="38" y="45" width="276" height="214" rx="14" fill="#f0f7f5" stroke="#8bbfb5" stroke-width="1.8"/>
+    <g font-size="14" fill="#395651">
+      <text x="55" y="86">应用名称</text>
+      <text x="55" y="134">项目链接</text>
+      <text x="55" y="182">图标图片</text>
+    </g>
+    <g fill="#fff" stroke="#acccc4">
+      <rect x="123" y="63" width="173" height="34" rx="6"/>
+      <rect x="123" y="111" width="173" height="34" rx="6"/>
+      <rect x="123" y="159" width="173" height="34" rx="6"/>
+    </g>
+    <g font-size="15">
+      <text x="135" y="86">论文写作</text>
+      <text x="135" y="134" font-family="Segoe UI, sans-serif">chatgpt.com/g/…</text>
+      <text x="165" y="181">book.png</text>
+    </g>
+    <rect x="134" y="165" width="22" height="22" rx="5" fill="#168678"/>
+    <use href="#book" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#book" transform="translate(137 168) scale(.65)"/>
+    <rect x="55" y="209" width="241" height="34" rx="7" fill="#168678"/>
+    <text x="175" y="232" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">生成 APK</text>
+    <use href="#arrow" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#arrow" transform="translate(332 152)"/>
+    <!-- The APK carries the icon selected in the generator. -->
+    <path d="M417 66h84l39 39v124a7 7 0 0 1-7 7H417a7 7 0 0 1-7-7V73a7 7 0 0 1 7-7z" fill="#f1f5f8" stroke="#90a3b4" stroke-width="2"/>
+    <path d="M501 67v38h38" fill="#e0e9ef" stroke="#90a3b4" stroke-width="2"/>
+    <rect x="456" y="110" width="38" height="38" rx="9" fill="#168678"/>
+    <use href="#book" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#book" transform="translate(463 117)"/>
+    <text x="475" y="191" text-anchor="middle" font-size="36" font-weight="700">APK</text>
+    <use href="#arrow" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#arrow" transform="translate(565 152)"/>
+    <!-- Android tablet home screen. -->
+    <rect x="641" y="58" width="275" height="185" rx="19" fill="#f6f8fa" stroke="#90a3b4" stroke-width="2"/>
+    <rect x="651" y="68" width="255" height="165" rx="12" fill="#fff" stroke="#e3e9ee"/>
+    <rect x="672" y="94" width="92" height="88" rx="14" fill="#eaf6f2"/>
+    <rect x="697" y="104" width="42" height="42" rx="10" fill="#168678"/>
+    <use href="#book" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#book" transform="translate(706 113)"/>
+    <text x="718" y="167" text-anchor="middle" font-size="14">论文写作</text>
+    <rect x="797" y="104" width="42" height="42" rx="10" fill="#547ec7"/>
+    <path d="M814 113h8m-7 1v8l-6 9a2 2 0 0 0 2 3h14a2 2 0 0 0 2-3l-6-9v-8m-8 14h10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="818" y="167" text-anchor="middle" font-size="14">课程实验</text>
+    <rect x="751" y="218" width="55" height="4" rx="2" fill="#a0afbc"/>
+    <g text-anchor="middle" font-size="21" font-weight="600">
+      <text x="176" y="305">自定义项目入口</text>
+      <text x="475" y="305">生成安装包</text>
+      <text x="778" y="305">从桌面进入项目</text>
+    </g>
+    <g text-anchor="middle" font-size="15" fill="#49635d">
+      <text x="176" y="334">填写名称、链接并选择图标</text>
+      <text x="475" y="334">将 APK 安装到 Android 设备</text>
+      <text x="778" y="334">点击图标，在 ChatGPT 中打开</text>
+    </g>
+  </g>
+</svg>
