@@ -1,60 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-labelledby="title desc">
-  <title id="title">GPT-Launcher 操作流程</title>
-  <desc id="desc">在生成器中新建项目，填写名称和 ChatGPT 链接，选择图标与目标平台，生成 Android APK 或 Windows 桌面入口并安装。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">GPT-Launcher 项目桌面入口流程</title>
+  <desc id="desc">填写 ChatGPT 项目名称和链接，选择图标及目标平台，生成 Android APK 或 Windows 入口，从桌面打开项目。</desc>
   <defs>
-    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f6faf8"/><stop offset="1" stop-color="#eef4f2"/></linearGradient>
-    <g id="folder" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M3 8V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 9h18"/>
-    </g>
-    <g id="arrow" fill="none" stroke="#91aaa4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0h42m-10-9 10 9-10 9"/></g>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5fbf9"/><stop offset=".55" stop-color="#f7f7ff"/><stop offset="1" stop-color="#fff7ed"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d9b83"/><stop offset="1" stop-color="#12695f"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#33554d" flood-opacity=".10"/></filter>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#39a890"/></marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#9983e7"/></marker>
   </defs>
-  <rect x="1" y="1" width="1038" height="518" rx="24" fill="url(#bg)" stroke="#d8e5e1"/>
-  <g font-family="Segoe UI, Microsoft YaHei, sans-serif" fill="#173530">
-    <text x="48" y="58" font-size="24" font-weight="700">从项目链接到桌面入口</text>
-    <text x="48" y="86" font-size="14" fill="#55706a">Windows 与 Android 生成器都支持创建 Android 或 Windows 入口</text>
-    <!-- Project form -->
-    <rect x="40" y="122" width="286" height="300" rx="15" fill="#fff" stroke="#cbdcd7"/>
-    <rect x="40" y="122" width="286" height="45" rx="15" fill="#e8f1ee"/>
-    <path d="M40 153h286v14H40z" fill="#e8f1ee"/>
-    <text x="60" y="151" font-size="16" font-weight="700">1 · 填写项目</text>
-    <text x="60" y="198" font-size="13" fill="#49645e">桌面名称</text>
-    <rect x="60" y="207" width="246" height="34" rx="6" fill="#fbfdfc" stroke="#d2dfdc"/>
-    <text x="72" y="229" font-size="13" fill="#71847f">我的项目</text>
-    <text x="60" y="269" font-size="13" fill="#49645e">ChatGPT 项目链接</text>
-    <rect x="60" y="278" width="246" height="42" rx="6" fill="#fbfdfc" stroke="#d2dfdc"/>
-    <text x="72" y="303" font-size="12" fill="#71847f">chatgpt.com/g/g-p-…</text>
-    <text x="60" y="350" font-size="13" fill="#49645e">系统图标 · 选择颜色</text>
-    <g transform="translate(65 363)">
-      <rect width="38" height="38" rx="7" fill="#fff4d6"/><use href="#folder" transform="translate(7 7) scale(1.05)" stroke="#f2ad00"/>
-      <circle cx="64" cy="19" r="13" fill="#191b1d"/><circle cx="100" cy="19" r="13" fill="#fa4243"/><circle cx="136" cy="19" r="13" fill="#ff6b1a"/><circle cx="172" cy="19" r="13" fill="#ffbf00"/>
+  <rect width="1200" height="660" rx="30" fill="url(#bg)"/>
+  <!-- playful decoration -->
+  <circle cx="1100" cy="75" r="30" fill="#ffbf4a" opacity=".2"/><circle cx="1140" cy="118" r="9" fill="#f18779" opacity=".5"/>
+  <path d="m1070 117 8 17 18 2-13 12 3 18-16-9-16 9 3-18-13-12 18-2z" fill="#f2a748" opacity=".65"/>
+  <circle cx="72" cy="555" r="21" fill="#9b8be9" opacity=".16"/><path d="M93 105q16-20 31 0t31 0" fill="none" stroke="#57b8a2" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+  <g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#193a35">
+    <text x="58" y="66" font-size="17" font-weight="700" fill="#168678" letter-spacing="2">GPT-LAUNCHER · 项目入口生成器</text>
+    <text x="58" y="112" font-size="34" font-weight="750">从项目列表，到桌面一键直达</text>
+    <text x="60" y="143" font-size="15" fill="#647c77">Windows 和 Android 都能制作，让每个 ChatGPT Project 都有自己的入口。</text>
+    <!-- Step 1 -->
+    <g filter="url(#shadow)"><rect x="42" y="184" width="330" height="390" rx="24" fill="#fff"/></g>
+    <rect x="64" y="205" width="94" height="29" rx="14.5" fill="#e2f5ef"/><text x="111" y="225" text-anchor="middle" font-size="13" font-weight="700" fill="#168678">STEP 01</text>
+    <text x="64" y="272" font-size="23" font-weight="700">先把项目配好</text>
+    <text x="64" y="300" font-size="14" fill="#758984">名称 · 链接 · 图标</text>
+    <rect x="64" y="322" width="286" height="52" rx="12" fill="#f6f9f8" stroke="#e4ece9"/>
+    <circle cx="88" cy="348" r="12" fill="#dff4ec"/><path d="M82 349q6-10 12 0v4H82z" fill="#168678"/>
+    <text x="111" y="344" font-size="11" fill="#7b8f8a">桌面显示名称</text><text x="111" y="363" font-size="14" font-weight="600">我的项目</text>
+    <rect x="64" y="385" width="286" height="66" rx="12" fill="#f6f9f8" stroke="#e4ece9"/>
+    <circle cx="88" cy="417" r="12" fill="#eee9ff"/><path d="M82 418a6 6 0 0 1 12 0M88 412v6l4 2" fill="none" stroke="#8069d5" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="111" y="409" font-size="11" fill="#7b8f8a">ChatGPT Project 链接</text><text x="111" y="431" font-size="13" fill="#485f59">chatgpt.com/g/g-p-…</text>
+    <text x="64" y="483" font-size="13" font-weight="650">挑一个代表它的图标</text>
+    <g transform="translate(64 500)">
+      <rect width="42" height="42" rx="12" fill="#fff3d6"/><path d="M9 17v-4q0-2 2-2h8l4 5h8q2 0 2 2v11q0 2-2 2H11q-2 0-2-2zM9 18h24" fill="none" stroke="#e8a900" stroke-width="2.3" stroke-linejoin="round"/>
+      <circle cx="68" cy="21" r="9" fill="#182322"/><circle cx="98" cy="21" r="9" fill="#fb655e"/><circle cx="128" cy="21" r="9" fill="#ff9a46"/><circle cx="158" cy="21" r="9" fill="#f4bd35"/><circle cx="188" cy="21" r="9" fill="#38b980"/><circle cx="218" cy="21" r="9" fill="#5d9ff0"/>
+      <text x="255" y="26" font-size="12" fill="#168678">+ 自定义</text>
     </g>
-    <text x="60" y="415" font-size="12" fill="#71847f">31 个可搜索图案 · 支持 PNG/JPG</text>
-    <use href="#arrow" transform="translate(344 272)"/>
-    <!-- Target choice -->
-    <rect x="402" y="122" width="260" height="300" rx="15" fill="#fff" stroke="#cbdcd7"/>
-    <rect x="402" y="122" width="260" height="45" rx="15" fill="#e8f1ee"/>
-    <path d="M402 153h260v14H402z" fill="#e8f1ee"/>
-    <text x="422" y="151" font-size="16" font-weight="700">2 · 选择目标</text>
-    <text x="422" y="198" font-size="13" fill="#49645e">入口安装到哪里？</text>
-    <rect x="422" y="215" width="220" height="62" rx="9" fill="#f5f8f7" stroke="#d8e5e1"/>
-    <rect x="438" y="232" width="28" height="28" rx="6" fill="#168678"/><path d="M445 239h14v14h-14z" fill="none" stroke="#fff" stroke-width="2"/>
-    <text x="478" y="243" font-size="14" font-weight="600">Android 桌面</text><text x="478" y="262" font-size="12" fill="#71847f">生成 APK</text>
-    <rect x="422" y="291" width="220" height="62" rx="9" fill="#f5f8f7" stroke="#d8e5e1"/>
-    <rect x="438" y="308" width="28" height="28" rx="6" fill="#dce9e5"/><path d="M443 314h18v13h-18zM449 329h6" fill="none" stroke="#168678" stroke-width="1.8"/>
-    <text x="478" y="319" font-size="14" font-weight="600">Windows 桌面</text><text x="478" y="338" font-size="12" fill="#71847f">创建快捷方式 / ZIP</text>
-    <rect x="422" y="371" width="220" height="34" rx="7" fill="#168678"/><text x="532" y="393" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">生成入口</text>
-    <use href="#arrow" transform="translate(680 272)"/>
-    <!-- Install outcomes -->
-    <rect x="738" y="122" width="262" height="300" rx="15" fill="#fff" stroke="#cbdcd7"/>
-    <rect x="738" y="122" width="262" height="45" rx="15" fill="#e8f1ee"/>
-    <path d="M738 153h262v14H738z" fill="#e8f1ee"/>
-    <text x="758" y="151" font-size="16" font-weight="700">3 · 安装并打开</text>
-    <rect x="760" y="190" width="218" height="91" rx="11" fill="#f5f8f7"/>
-    <rect x="776" y="207" width="42" height="42" rx="10" fill="#168678"/><use href="#folder" transform="translate(786 217) scale(.9)"/>
-    <text x="832" y="218" font-size="14" font-weight="600">Android</text><text x="832" y="239" font-size="12" fill="#71847f">安装 APK 后点桌面图标</text><text x="832" y="258" font-size="12" fill="#71847f">优先由 ChatGPT App 打开</text>
-    <rect x="760" y="295" width="218" height="91" rx="11" fill="#f5f8f7"/>
-    <rect x="776" y="312" width="42" height="42" rx="10" fill="#547ec7"/><path d="M786 321h22v17h-22zM793 341h8" fill="none" stroke="#fff" stroke-width="2"/>
-    <text x="832" y="323" font-size="14" font-weight="600">Windows</text><text x="832" y="344" font-size="12" fill="#71847f">安装桌面快捷方式</text><text x="832" y="363" font-size="12" fill="#71847f">默认浏览器打开项目</text>
-    <text x="520" y="475" text-anchor="middle" font-size="13" fill="#55706a">从「我的项目」重新生成，可更新已有入口</text>
+    <!-- connector from step 1 to step 2 -->
+    <path d="M383 376h32" stroke="#39a890" stroke-width="4" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    <!-- Step 2 -->
+    <g filter="url(#shadow)"><rect x="430" y="184" width="330" height="390" rx="24" fill="#fff"/></g>
+    <rect x="452" y="205" width="94" height="29" rx="14.5" fill="#eeeaff"/><text x="499" y="225" text-anchor="middle" font-size="13" font-weight="700" fill="#7866cf">STEP 02</text>
+    <text x="452" y="272" font-size="23" font-weight="700">决定放到哪里</text>
+    <text x="452" y="300" font-size="14" fill="#758984">两个生成器都能制作两种入口</text>
+    <rect x="452" y="322" width="286" height="94" rx="18" fill="#fff5e9" stroke="#ffe2bd"/>
+    <rect x="470" y="342" width="51" height="51" rx="15" fill="#ffdda9"/>
+    <rect x="485" y="350" width="22" height="34" rx="4" fill="#fff" stroke="#e89536" stroke-width="2"/><path d="M490 355h12M493 379h6" stroke="#e89536" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="538" y="357" font-size="16" font-weight="700" fill="#99571e">Android 桌面</text><text x="538" y="380" font-size="13" fill="#896e59">生成 APK · 安装到手机/平板</text><rect x="538" y="389" width="61" height="19" rx="9.5" fill="#f6d39e"/><text x="568" y="403" text-anchor="middle" font-size="10" font-weight="700" fill="#85551f">.APK</text>
+    <rect x="452" y="432" width="286" height="94" rx="18" fill="#edf5ff" stroke="#d6e7ff"/>
+    <rect x="470" y="452" width="51" height="51" rx="15" fill="#d8e9ff"/>
+    <rect x="480" y="462" width="31" height="23" rx="3" fill="#fff" stroke="#5c8fd5" stroke-width="2"/><path d="M495 485v8m-8 0h16" stroke="#5c8fd5" stroke-width="2" stroke-linecap="round"/>
+    <text x="538" y="467" font-size="16" font-weight="700" fill="#315f9d">Windows 桌面</text><text x="538" y="490" font-size="13" fill="#667b95">创建快捷方式 · 可导出 ZIP</text><rect x="538" y="499" width="61" height="19" rx="9.5" fill="#d4e5fa"/><text x="568" y="513" text-anchor="middle" font-size="10" font-weight="700" fill="#315f9d">.ZIP</text>
+    <path d="M760 353q28 0 28 25v22q0 14 19 14" fill="none" stroke="#39a890" stroke-width="4" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    <path d="M760 479q28 0 28-25v-22q0-14 19-14" fill="none" stroke="#9983e7" stroke-width="4" stroke-linecap="round" marker-end="url(#arrowPurple)"/>
+    <!-- Step 3 -->
+    <g filter="url(#shadow)"><rect x="818" y="184" width="340" height="390" rx="24" fill="#fff"/></g>
+    <rect x="840" y="205" width="94" height="29" rx="14.5" fill="#fff0e9"/><text x="887" y="225" text-anchor="middle" font-size="13" font-weight="700" fill="#df7650">STEP 03</text>
+    <text x="840" y="272" font-size="23" font-weight="700">桌面一点就打开</text>
+    <text x="840" y="300" font-size="14" fill="#758984">直达对应的 ChatGPT Project</text>
+    <rect x="840" y="322" width="296" height="99" rx="18" fill="#f2fbf7"/>
+    <rect x="858" y="341" width="62" height="62" rx="18" fill="#d9f4e7"/><rect x="870" y="351" width="38" height="41" rx="10" fill="url(#green)"/>
+    <path d="M878 362h22v14h-12l-6 5v-5h-4z" fill="none" stroke="#fff" stroke-width="2.3" stroke-linejoin="round"/>
+    <text x="936" y="359" font-size="15" font-weight="700" fill="#256c59">Android</text><text x="936" y="381" font-size="13" fill="#667d75">优先在 ChatGPT App 打开</text><text x="936" y="402" font-size="12" fill="#91a39e">没有 App 时交给浏览器</text>
+    <rect x="840" y="438" width="296" height="99" rx="18" fill="#f4f2ff"/>
+    <rect x="858" y="457" width="62" height="62" rx="18" fill="#e5e0ff"/><rect x="870" y="467" width="38" height="41" rx="10" fill="#7767d9"/>
+    <path d="M877 477h24v16h-24zM886 493v6m-6 0h16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="936" y="475" font-size="15" font-weight="700" fill="#5f53b1">Windows</text><text x="936" y="497" font-size="13" fill="#726c98">使用默认浏览器打开</text><text x="936" y="518" font-size="12" fill="#a19bbf">每个项目都有独立图标</text>
+    <!-- joyful finish -->
+    <path d="M1080 567q11 0 14 10 3-10 14-10-11-3-14-14-3 11-14 14" fill="#ffaf58"/>
+    <text x="600" y="622" text-anchor="middle" font-size="14" fill="#6c827c">少翻几页列表，把常用项目放到手边 ✦</text>
   </g>
 </svg>
